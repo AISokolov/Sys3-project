@@ -33,11 +33,15 @@ notification.delete('/:notificationId', async (req, res) => {
 
         if (!deleted) {
             return res.status(404).json({ message: 'Notification not found' });
+            console.error("API ERROR:", error);
+            res.status(500).json({ message: "Internal server error" });
         }
 
         return res.json({ message: 'Notification deleted' });
     } catch (error) {
         return res.status(500).json({ message: 'Failed to delete notification' });
+        console.error("API ERROR:", error);
+        res.status(500).json({ message: "Internal server error" });
     }
 });
 

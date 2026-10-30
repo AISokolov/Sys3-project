@@ -227,6 +227,8 @@ function SubscriptionsPage() {
       setTimeout(() => navigate('/profile'), 700);
     } catch (error) {
       setGroupError('Could not create group yet. Check if POST /groups exists in the backend.');
+      console.error("API ERROR:", error);
+      res.status(500).json({ message: "Internal server error" });
     } finally {
       setIsGroupSaving(false);
     }
@@ -262,6 +264,8 @@ function SubscriptionsPage() {
     } catch (error) {
       setAvailableGroups([]);
       setGroupError('Could not load groups yet. Check if GET /groups/service/:typeId exists in the backend.');
+      console.error("API ERROR:", error);
+      res.status(500).json({ message: "Internal server error" });
     } finally {
       setIsGroupsLoading(false);
     }

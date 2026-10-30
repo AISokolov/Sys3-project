@@ -1,4 +1,4 @@
-const db = require('../db/db');
+const db = require('../db/db.js');
 
 // Update user profile information
 async function updateProfile(id, username, email, password) {

@@ -1,3 +1,16 @@
+
+# Website is available here: [SplitApp](http://78.17.220.166:3000/)
+
+
+## Documentation
+
+Detailed documentation of the project, including the development process, system architecture, implementation, and technical decisions, is available in the [`docs/`](./docs/) directory.
+
+The project report can be found here:
+
+📄 **[Read the Project Report](./docs/Report.pdf)**
+
+
 # SplitApp
 
 SplitApp is an information system for sharing the cost of digital subscriptions between small groups of users such as friends, roommates, classmates, or family members.
@@ -141,32 +154,6 @@ npm run build
 ```bash
 npm run preview
 ```
-
-## Project Structure
-
-```text
-src/
-  assets/
-  components/
-  context/
-  pages/
-  App.jsx
-  main.jsx
-public/
-index.html
-```
-
-## Future Improvements
-
-Possible next steps based on the report and current project direction:
-
-- reconnect the frontend to a real backend API
-- implement persistent authentication
-- add group invitations and membership management
-- support real payment tracking and reminders
-- add role-based authorization on the server side
-- implement notifications and billing-date workflows
-- connect the logical and physical database design to production-ready APIs
 
 ## Author
 

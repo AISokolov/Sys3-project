@@ -30,6 +30,8 @@ profile.put('/', async (req, res) => {
         return res.json(updatedUser);
     } catch (error) {
         return res.status(500).json({ message: 'Failed to update profile' });
+        console.error("API ERROR:", error);
+        res.status(500).json({ message: "Internal server error" });
     }
 });
 
@@ -46,6 +48,8 @@ profile.get('/subscriptions', async (req, res) => {
         return res.json(subscriptions)
     } catch (error) {
         return res.status(500).json({ message: 'Failed to get subscriptions' });
+        console.error("API ERROR:", error);
+        res.status(500).json({ message: "Internal server error" });
     }
 })
 
@@ -85,10 +89,14 @@ profile.post('/subscriptions/:subId/pay', async (req, res) => {
         const renewResult = await renewSubscription(id, subId)
         if (!renewResult) {
             return res.status(404).json({ message: 'Subscription not found' });
+            console.error("API ERROR:", error);
+            res.status(500).json({ message: "Internal server error" });
         }
         return res.json({ message: 'Subscription renewed' })
     } catch (error) {
         return res.status(500).json({ message: 'Failed to renew subscription' });
+        console.error("API ERROR:", error);
+        res.status(500).json({ message: "Internal server error" });
     }
 })
 
