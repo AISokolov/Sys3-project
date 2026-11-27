@@ -1,7 +1,3 @@
-
-# Website is available here: [SplitApp](http://78.17.220.166:3000/)
-
-
 ## Documentation
 
 Detailed documentation of the project, including the development process, system architecture, implementation, and technical decisions, is available in the [`docs/`](./docs/) directory.
